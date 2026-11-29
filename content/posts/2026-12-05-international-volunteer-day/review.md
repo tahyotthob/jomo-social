@@ -16,3 +16,7 @@ Role: Policy and Safety Reviewer (fact-check by Fact-checker)
 | 12 | Links | The join link opens |
 
 Verdict: **PASS**
+
+## Operator sign-off (2026-11-29)
+
+Approved by the operator ("Approve all").
