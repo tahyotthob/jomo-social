@@ -27,6 +27,7 @@ Every post should serve at least one of these.
     - Sun 29 Nov: 3.3 Impact Measurement and Project Pitching (Dr. Akpem Terese Shadrach).
   - **Then:** a 30-day Climate Action Challenge.
   - **Tagline:** "YCEF 2026: Understand. Educate. Act."
+  - **Weekend 3 swap (operator, 2026-11-29):** Dr. Shadrach's 3.3 ran on Sat 28 Nov and Ochanya Okoh's 3.1 on Sun 29 Nov.
   - **This schedule overrides the handbook's session table.** James Odhiambo and Joseph Ngur are not on the final schedule.
 - **YCEF application link:** https://jomoclimatechange.org/events?apply=ycef (use this in every YCEF call to action; confirmed working by the operator, 2026-10-23). Applications close **Tue 3 Nov 2026 at 11:59 PM WAT**, which is 12:59 AM on Wed 4 Nov in Zambia (operator, 2026-10-24; the earlier close of Mon 26 Oct was extended). Say both times when a post speaks to Zambia.
 - **Past work to use as proof:** tree planting, community and market clean-ups, school sensitisation, the "My Photo With Earth" campaign.
