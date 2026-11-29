@@ -9,3 +9,7 @@ Role: Policy and Safety Reviewer (fact-check by Fact-checker)
 | 11 | Fundraising | No donation ask: "give an hour, not money" |
 
 Verdict: **PASS**
+
+## Operator sign-off (2026-11-29)
+
+Approved by the operator ("Approve all").
