@@ -21,3 +21,7 @@ Role: Policy and Safety Reviewer (fact-check by Fact-checker)
 | 7 | Climate claims | None beyond the official texts |
 
 Verdict: **PASS**
+
+## Operator sign-off (2026-11-29)
+
+Approved by the operator ("Approve all").
