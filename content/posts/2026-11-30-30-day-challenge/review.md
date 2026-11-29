@@ -16,3 +16,7 @@ Role: Policy and Safety Reviewer (fact-check by Fact-checker)
 | 13 | Safety | The handbook's own rule (no unsafe sites) is respected in the examples |
 
 Verdict: **PASS**
+
+## Operator sign-off (2026-11-29)
+
+Approved by the operator ("Approve all").
