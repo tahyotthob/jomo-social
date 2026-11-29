@@ -9,3 +9,7 @@ Role: Policy and Safety Reviewer (fact-check by Fact-checker)
 | 13 | Safety | No instruction to enter drains or unsafe sites |
 
 Verdict: **PASS**
+
+## Operator sign-off (2026-11-29)
+
+Approved by the operator ("Approve all").
