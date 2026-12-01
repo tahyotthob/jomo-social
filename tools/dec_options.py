@@ -24,6 +24,17 @@ FONTS = f"""<style>
 def wrap(body, theme, w=1080, h=1350):
     return page(FONTS + body, theme, 0, 0, w, h)
 
+
+def tree(w, stroke, star, extra=""):
+    """A small hand-drawn sketch of a Christmas tree: wobbly line work, a star, a few dots."""
+    return f'''<svg style="position:absolute;z-index:2;{extra}" width="{w}" height="{w*1.3:.0f}" viewBox="0 0 200 260" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 38 C92 60 74 80 56 96 C70 95 78 94 84 93 C70 116 52 134 34 150 C52 149 64 148 72 146 C58 170 38 190 18 206 C60 203 140 203 182 207 C162 190 142 171 128 147 C137 149 149 150 166 151 C148 134 130 116 116 93 C123 95 131 96 145 97 C126 81 108 61 100 38 Z" stroke="{stroke}" stroke-width="5"/>
+  <path d="M86 207 C88 220 87 232 88 244 M114 207 C112 221 113 232 112 244 M80 245 C94 247 106 247 120 245" stroke="{stroke}" stroke-width="5"/>
+  <path d="M100 6 L106 22 L123 23 L110 33 L114 49 L100 40 L86 49 L90 33 L77 23 L94 22 Z" fill="{star}" stroke="{star}" stroke-width="3"/>
+  <path d="M60 128 C80 136 104 132 122 120 M44 182 C76 192 120 190 152 176" stroke="{star}" stroke-width="4" stroke-dasharray="2 12"/>
+  <circle cx="92" cy="112" r="6" fill="{star}" stroke="none"/><circle cx="128" cy="166" r="6" fill="{star}" stroke="none"/><circle cx="66" cy="172" r="6" fill="{star}" stroke="none"/><circle cx="108" cy="72" r="5" fill="{star}" stroke="none"/>
+</svg>'''
+
 # ---------- Option A: the month as a calendar ----------
 def cal():
     # 1 Dec 2026 is a Tuesday; Monday-first grid
@@ -47,7 +58,8 @@ def cal():
   <div class="serif" style="font-size:236px;margin-top:20px;color:{INK}">Decem<span style="font-style:italic;color:{OLIVE}">ber.</span></div>
   <div style="display:grid;grid-template-columns:repeat(7,1fr);row-gap:10px;margin-top:50px">{html}</div>
   <div class="sans" style="margin-top:22px;font-size:24px;font-weight:700;color:rgba(30,34,32,.75)">{legend}</div>
- </div>""", "off")
+ </div>
+ {tree(200, INK, OLIVE, "right:60px;bottom:160px;transform:rotate(4deg)")}""", "off")
 
 # ---------- Option B: 31 days left ----------
 def countdown():
@@ -57,6 +69,7 @@ def countdown():
   <div class="serif" style="font-size:118px;margin-top:40px;color:{OFF}">Welcome to<br><span style="font-style:italic;color:{LIME}">December.</span></div>
  </div>
  <div class="sans" style="position:absolute;z-index:1;right:70px;top:420px;font-size:620px;font-weight:800;line-height:.8;letter-spacing:-.06em;color:transparent;-webkit-text-stroke:3px {LIME}">31</div>
+ {tree(170, OFF, LIME, "right:110px;bottom:170px;transform:rotate(-3deg)")}
  <div style="position:absolute;z-index:2;left:90px;bottom:180px;width:560px">
   <div style="height:3px;width:90px;background:{LIME};margin-bottom:30px"></div>
   <div class="serif" style="font-size:64px;color:{OFF};line-height:1.05">31 days left in 2026.<br><span style="font-style:italic;color:{LIME}">Make them count.</span></div>
