@@ -128,3 +128,11 @@ The changes for this run:
 - **Sat 21 facilitator posts (B1) skipped.** Ashraf Nehal is held until his bio is confirmed. Kamal Daniyal and Ashraf are credited in the Mon 23 recap instead.
 - **B4 reframed:** COP31 has no official adopted outcome yet (Fact-checker, 2026-11-21), so Tue 24 becomes "How does a COP agree anything?", process only. It gets re-checked on Mon 23. "What was agreed" follows once the decisions are published.
 - **Wed 25 Nov:** quiet share of the UN's post on LinkedIn (operator).
+
+## Week C changes (operator, 2026-11-29)
+
+- **All of week B went out** (operator, 2026-11-29).
+- **Weekend 3 swap:** Dr. Shadrach (3.3) moved to Sat 28 and Ochanya Okoh (3.1) to Sun 29. The Sat 28 facilitator posts weren't made; Weekend 3 facilitators are credited in the Mon 30 challenge launch. Ashraf Nehal is credited by name and session only.
+- **C5 "YCEF in numbers" dropped** (operator).
+- **COP31 "what happened" added on Wed 2 Dec.** The Fact-checker (2026-11-29) confirmed the close on Sun 22 Nov and that the cover decision was not adopted.
+- **International Volunteer Day (Sat 5 Dec)** is produced in this batch. World Soil Day is skipped: FAO has published no 2026 theme.
