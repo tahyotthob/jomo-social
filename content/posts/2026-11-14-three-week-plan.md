@@ -135,4 +135,4 @@ The changes for this run:
 - **Weekend 3 swap:** Dr. Shadrach (3.3) moved to Sat 28 and Ochanya Okoh (3.1) to Sun 29. The Sat 28 facilitator posts weren't made; Weekend 3 facilitators are credited in the Mon 30 challenge launch. Ashraf Nehal is credited by name and session only.
 - **C5 "YCEF in numbers" dropped** (operator).
 - **COP31 "what happened" added on Wed 2 Dec.** The Fact-checker (2026-11-29) confirmed the close on Sun 22 Nov and that the cover decision was not adopted.
-- **International Volunteer Day (Sat 5 Dec)** is produced in this batch. World Soil Day is skipped: FAO has published no 2026 theme.
+- **International Volunteer Day (Sat 5 Dec)** is produced in this batch. World Soil Day is skipped: FAO has published no formal 2026 theme (it is running a #SoilCompaction campaign instead).

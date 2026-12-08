@@ -1,4 +1,4 @@
-# December plan: Green Christmas, Tue 8 Dec 2026 to Fri 1 Jan 2027 (awaiting operator approval)
+# December plan: Green Christmas, Tue 8 Dec 2026 to Fri 1 Jan 2027 (approved by the operator, 2026-12-08)
 Role: Editor-in-Chief
 
 **Operator decisions (2026-12-08):**
