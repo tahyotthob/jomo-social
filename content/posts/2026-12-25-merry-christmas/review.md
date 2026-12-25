@@ -13,6 +13,6 @@ Role: Policy and Safety Reviewer (fact-check by Fact-checker)
 
 Verdict: **PASS, subject to the operator confirming the image rights**
 
-## Operator sign-off
+## Operator sign-off (2026-12-25)
 
-Awaiting the operator.
+Approved by the operator ("Approved, and open the pull request"), in reply to a sign-off request that asked them to confirm the rights to the background picture. The picture's source and licence are still not written down here; add them if they are known.
